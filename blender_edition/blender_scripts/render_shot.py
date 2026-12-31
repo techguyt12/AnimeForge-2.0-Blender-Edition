@@ -19,7 +19,7 @@ def main():
     if args.start < 0 or args.end < args.start:
         raise ValueError("Invalid inclusive frame range")
     scene = bpy.context.scene
-    scene.render.engine = "BLENDER_EEVEE_NEXT" if hasattr(bpy.app, "version") and bpy.app.version >= (4, 2, 0) else "BLENDER_EEVEE"
+    scene.render.engine = "BLENDER_EEVEE_NEXT" if (4, 2, 0) <= bpy.app.version < (5, 0) else "BLENDER_EEVEE"
     scene.frame_start = args.start
     scene.frame_end = args.end
     scene.render.image_settings.file_format = "PNG"
