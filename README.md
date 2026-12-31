@@ -16,7 +16,7 @@ Windows 11, Intel i7-13650HX, 16 GB RAM, NVIDIA RTX 3050 Laptop GPU 6 GB. Start 
 ## What exists
 - Selectively ported story-room contract/review modules from original AnimeForge (MIT).
 - New, separate `blender_edition` package containing strict shot-manifest parsing.
-- Starter Blender-internal frame renderer and small unittest suite.
+- Local Blender backend for scene setup, keyframes, stills, PNG sequences and video.
 - Architecture, migration boundaries, and a first 15-second Raven/Kael shot placeholder.
 
 ## Test the Python planning layer
@@ -24,12 +24,12 @@ Windows 11, Intel i7-13650HX, 16 GB RAM, NVIDIA RTX 3050 Laptop GPU 6 GB. Start 
 py -m unittest discover -s tests
 ```
 
-## Example render after creating a Blender test scene
+## Render the included 720p demo
 ```powershell
-blender --background assets/models/raven_kael_test.blend --python blender_edition/blender_scripts/render_shot.py -- --start 1 --end 24 --output "//renders/test/frame_"
+python -m blender_edition.backend examples/local_demo.json --blender 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe'
 ```
 
-The example `.blend` model does **not** exist yet. This is the interface we will test after a real rig is ready. The Blender executable must be installed and reachable on PATH or invoked by its full path.
+See [Windows setup and scene configuration](docs/BLENDER.md) for asset loading and demo verification.
 
 ## Separation
 Original repository: https://github.com/techguyt12/AnimeForge — unchanged.

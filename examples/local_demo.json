@@ -1,0 +1,42 @@
+{
+  "start": 1,
+  "end": 4,
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "render": ["still", "frames", "video"],
+  "camera": "Camera",
+  "objects": [
+    {
+      "name": "Performer",
+      "create": "cube",
+      "transform": {"scale": [0.65, 0.65, 0.65]},
+      "keys": [
+        {"frame": 1, "transform": {"location": [-0.8, 0, 0.7], "rotation_euler": [0, 0, 0]}},
+        {"frame": 4, "transform": {"location": [0.8, 0, 1.1], "rotation_euler": [0, 0, 0.7]}}
+      ]
+    },
+    {
+      "name": "Stage",
+      "create": "cube",
+      "transform": {"location": [0, 0, -0.15], "scale": [6, 6, 0.15]}
+    },
+    {
+      "name": "Camera",
+      "create": "camera",
+      "lens": 43,
+      "transform": {"rotation_euler": [1.16, 0, 0]},
+      "keys": [
+        {"frame": 1, "transform": {"location": [-0.6, -6, 3.3]}},
+        {"frame": 4, "transform": {"location": [0.6, -6, 3.3]}}
+      ]
+    },
+    {
+      "name": "Key",
+      "create": "AREA",
+      "energy": 900,
+      "size": 4,
+      "transform": {"location": [1, -2, 5], "rotation_euler": [0.2, 0, 0]}
+    }
+  ]
+}
