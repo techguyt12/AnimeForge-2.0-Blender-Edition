@@ -1,0 +1,14 @@
+{
+  "title": "Beyond the Lens — technical animation test",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0,
+      "end": 360,
+      "blend_file": "assets/models/raven_kael_test.blend"
+    }
+  ]
+}
