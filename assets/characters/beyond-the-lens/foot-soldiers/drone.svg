@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#edf2f7"/><rect width="1200" height="104" fill="#1b2637"/><rect y="104" width="1200" height="8" fill="#638a96"/>
+<text x="34" y="73" fill="#fff" font-size="48" font-weight="800" font-family="Arial">RECON DRONE</text><text x="1160" y="67" text-anchor="end" fill="#b7cee2" font-size="23" font-family="Arial">BEYOND THE LENS | FOOT SOLDIER CONCEPT</text>
+<rect x="20" y="135" width="500" height="630" rx="22" fill="#f9fbff" stroke="#bfd0dc" stroke-width="4"/>
+<g transform="translate(12 58) scale(1 .93)"><g transform="translate(100 236)"><path d="M8 154L118 93L229 149L120 203Z" fill="#253947" stroke="#14202e" stroke-width="10"/><path d="M51 174L23 258 M200 178L233 255" stroke="#638a96" stroke-width="15"/><ellipse cx="120" cy="162" rx="65" ry="47" fill="#1c2e3d" stroke="#637e8d" stroke-width="8"/><circle cx="120" cy="160" r="27" fill="#f16b74"/><g fill="#1b2c38" stroke="#708594" stroke-width="8"><ellipse cx="15" cy="136" rx="43" ry="11"/><ellipse cx="230" cy="134" rx="43" ry="11"/><ellipse cx="7" cy="263" rx="45" ry="11"/><ellipse cx="240" cy="259" rx="45" ry="11"/></g></g></g>
+<rect x="550" y="136" width="625" height="630" rx="22" fill="#fff" stroke="#c6d3de" stroke-width="4"/>
+<text x="581" y="194" font-size="24" fill="#627184" font-family="Arial">ROLE</text><text x="581" y="237" font-size="29" font-weight="bold" fill="#1c2c3e" font-family="Arial">Unmanned scout / threat scanner</text>
+<text x="581" y="284" font-size="24" fill="#627184" font-family="Arial">DESIGN HEIGHT</text><text x="581" y="327" font-size="32" font-weight="bold" fill="#1c2c3e" font-family="Arial">65 cm</text>
+<text x="581" y="383" font-size="24" fill="#627184" font-family="Arial">MOTION / EXPRESSION RANGE</text><text x="581" y="421" font-size="26" fill="#1c2c3e" font-family="Arial">Cold sensor · Alert · Disabled</text>
+<text x="581" y="487" font-size="24" fill="#627184" font-family="Arial">REUSABLE CASTING</text><text x="581" y="525" font-size="26" fill="#1c2c3e" font-family="Arial">1 reusable rig</text>
+<g transform="translate(580 590)"><rect width="554" height="100" rx="17" fill="#1c293b"/>
+<text x="23" y="40" fill="#c7d1e3" font-family="Arial" font-size="22">COLORS / EQUIPMENT</text>
+<rect x="27" y="54" width="80" height="29" fill="#253947"/><rect x="125" y="54" width="80" height="29" fill="#638a96"/><rect x="225" y="54" width="80" height="29" fill="#f16b74"/>
+<text x="329" y="77" font-family="Arial" font-size="24" fill="white">propellers</text></g>
+</svg>

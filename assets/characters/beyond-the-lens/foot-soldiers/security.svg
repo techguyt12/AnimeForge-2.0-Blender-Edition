@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#edf2f7"/><rect width="1200" height="104" fill="#1b2637"/><rect y="104" width="1200" height="8" fill="#b44150"/>
+<text x="34" y="73" fill="#fff" font-size="48" font-weight="800" font-family="Arial">SECURITY TROOPER</text><text x="1160" y="67" text-anchor="end" fill="#b7cee2" font-size="23" font-family="Arial">BEYOND THE LENS | FOOT SOLDIER CONCEPT</text>
+<rect x="20" y="135" width="500" height="630" rx="22" fill="#f9fbff" stroke="#bfd0dc" stroke-width="4"/>
+<g transform="translate(12 58) scale(1 .93)"><g stroke="#182433" stroke-width="7" stroke-linejoin="round">
+<ellipse cx="210" cy="698" rx="138" ry="20" fill="#233245" opacity=".16" stroke="none"/>
+<path d="M143 452L141 621L121 684L178 686L194 568L213 569L228 685L293 684L270 619L258 451Z" fill="#2b3444"/>
+<path d="M126 665L177 665L180 699L105 699Z M228 665L287 665L309 699L226 699Z" fill="#212b39"/>
+<path d="M126 682H179M228 684H297" stroke="#b44150" stroke-width="8"/>
+<path d="M136 280L92 299L73 431L88 502L125 497L137 373M258 280L307 302L328 442L309 498L273 494L263 372" fill="#35465b"/>
+<path d="M104 290L122 312L107 393L78 385L80 333Z M278 290L259 314L274 390L308 387L310 333Z" fill="#b44150"/>
+<path d="M135 257L119 294L130 454Q203 488 272 451L281 292L246 258Z" fill="#35465b"/>
+<path d="M127 303L205 330L271 302L271 350L207 380L128 351Z" fill="#b44150"/>
+<path d="M162 450L259 450" stroke="#161d2a" stroke-width="13"/>
+<path d="M159 164Q164 100 207 92Q256 94 258 164L273 220L250 267L163 267L142 221Z" fill="#35465b"/>
+<path d="M157 161Q203 125 268 161L260 224Q204 244 158 224Z" fill="#172534"/>
+<path d="M162 178H262L252 208H170Z" fill="#ed5a61" stroke="#182333" stroke-width="5"/>
+<path d="M174 246L251 246L238 266L182 266Z" fill="#141a24"/>
+<path d="M192 275H236" stroke="#b44150" stroke-width="6"/>
+<path d="M254 432L328 423L337 444L261 463Z" fill="#222f40" stroke="#718797" stroke-width="7"/></g></g>
+<rect x="550" y="136" width="625" height="630" rx="22" fill="#fff" stroke="#c6d3de" stroke-width="4"/>
+<text x="581" y="194" font-size="24" fill="#627184" font-family="Arial">ROLE</text><text x="581" y="237" font-size="29" font-weight="bold" fill="#1c2c3e" font-family="Arial">Standard aircraft / facility guard</text>
+<text x="581" y="284" font-size="24" fill="#627184" font-family="Arial">DESIGN HEIGHT</text><text x="581" y="327" font-size="32" font-weight="bold" fill="#1c2c3e" font-family="Arial">180 cm</text>
+<text x="581" y="383" font-size="24" fill="#627184" font-family="Arial">MOTION / EXPRESSION RANGE</text><text x="581" y="421" font-size="26" fill="#1c2c3e" font-family="Arial">Disciplined · Alert · Hesitant</text>
+<text x="581" y="487" font-size="24" fill="#627184" font-family="Arial">REUSABLE CASTING</text><text x="581" y="525" font-size="26" fill="#1c2c3e" font-family="Arial">6-12 pooled</text>
+<g transform="translate(580 590)"><rect width="554" height="100" rx="17" fill="#1c293b"/>
+<text x="23" y="40" fill="#c7d1e3" font-family="Arial" font-size="22">COLORS / EQUIPMENT</text>
+<rect x="27" y="54" width="80" height="29" fill="#35465b"/><rect x="125" y="54" width="80" height="29" fill="#b44150"/><rect x="225" y="54" width="80" height="29" fill="#ed5a61"/>
+<text x="329" y="77" font-family="Arial" font-size="24" fill="white">carbine</text></g>
+</svg>
