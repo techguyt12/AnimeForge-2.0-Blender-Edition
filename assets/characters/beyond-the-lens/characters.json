@@ -1,0 +1,139 @@
+{
+  "project": "Beyond the Lens",
+  "version": "0.1-draft",
+  "approval": "pending",
+  "characters": [
+    {
+      "id": "ren",
+      "name": "REN",
+      "role": "Protagonist / reluctant heir",
+      "age": "17",
+      "design_height_cm": 170,
+      "emotion_arc": "Anxious → determined",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/ren.svg",
+      "notes": "Begins physically weak and bullied. Early outfit is ordinary schoolwear; combat gear is a later wardrobe state. NEXUS glasses only after inheritance."
+    },
+    {
+      "id": "raven",
+      "name": "RAVEN",
+      "role": "Co-protagonist / protector",
+      "age": "~30",
+      "design_height_cm": 189,
+      "emotion_arc": "Controlled → protective",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/raven.svg",
+      "notes": "Former experimental subject with alien genetic material. Always wears black regulation sunglasses in most scenes; twin swords; scar by one eye."
+    },
+    {
+      "id": "kael",
+      "name": "DR. KAEL",
+      "role": "Scientist / Ren's father",
+      "age": "~38",
+      "design_height_cm": 182,
+      "emotion_arc": "Loving → obsessed → regretful",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/kael.svg",
+      "notes": "White research coat, ordinary prescription spectacles, short goatee. Protective of Ren but consumed by Martha's disappearance."
+    },
+    {
+      "id": "martha",
+      "name": "MARTHA",
+      "role": "Ren's mother / missing scientist",
+      "age": "Unknown",
+      "design_height_cm": 174,
+      "emotion_arc": "Tender → resolute",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/martha.svg",
+      "notes": "Humanlike alien-born hybrid, scientist, carried the original crystalline key. Whereabouts after returning to her civilization remain unknown."
+    },
+    {
+      "id": "voss",
+      "name": "MASTER VOSS",
+      "role": "Antagonist / forced-evolution leader",
+      "age": "~50",
+      "design_height_cm": 188,
+      "emotion_arc": "Composed → uncompromising",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/voss.svg",
+      "notes": "Believes human experimentation and extreme preparedness can save humanity from the alien civilization. Reserved posture; no exaggerated villain expressions."
+    },
+    {
+      "id": "aria",
+      "name": "ARIA",
+      "role": "NEXUS AI / digital companion",
+      "age": "N/A",
+      "design_height_cm": 168,
+      "emotion_arc": "Neutral → empathetic",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/aria.svg",
+      "notes": "Visual avatar only; remains inside Ren's glasses. Gradually learns emotions, does not have an independent physical body."
+    },
+    {
+      "id": "amara",
+      "name": "AMARA",
+      "role": "Supporting lead / Ren's friend",
+      "age": "17",
+      "design_height_cm": 166,
+      "emotion_arc": "Wry → concerned → affectionate",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/amara.svg",
+      "notes": "Ordinary girl, no hidden superhero role. Lives in futuristic South Africa; grounds Ren emotionally, gradual romance."
+    },
+    {
+      "id": "cipher",
+      "name": "CIPHER",
+      "role": "Elite 01 / cybernetic hunter",
+      "age": "Unknown",
+      "design_height_cm": 187,
+      "emotion_arc": "Analytical → unstable",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/cipher.svg",
+      "notes": "Human biological brain and face; the rest is mechanical. Threatening because of strategy and machine integration."
+    },
+    {
+      "id": "titan",
+      "name": "TITAN",
+      "role": "Elite 02 / enhanced fighter",
+      "age": "Unknown",
+      "design_height_cm": 210,
+      "emotion_arc": "Impatient → enraged",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/titan.svg",
+      "notes": "Exceptionally muscular; artificial metallic veins carry energy. Design should feel heavy, not bulky beyond easy 2D rigging."
+    },
+    {
+      "id": "phantom",
+      "name": "PHANTOM",
+      "role": "Elite 03 / dimensional weapons",
+      "age": "Unknown",
+      "design_height_cm": 176,
+      "emotion_arc": "Detached → conflicted",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/phantom.svg",
+      "notes": "Provisional design and identity. Limited dimensional weapon interface and possible past connection with Raven."
+    },
+    {
+      "id": "rift",
+      "name": "RIFT",
+      "role": "Elite 04 / spatial manipulator",
+      "age": "Unknown",
+      "design_height_cm": 183,
+      "emotion_arc": "Curious → obsessive",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/rift.svg",
+      "notes": "Provisional design. Distorts distance and redirects attacks; precise geometric effects should be reused as assets."
+    },
+    {
+      "id": "genesis",
+      "name": "GENESIS",
+      "role": "Elite 05 / hidden threat",
+      "age": "Unknown",
+      "design_height_cm": 196,
+      "emotion_arc": "Unreadable → unknown",
+      "stage": "concept_pending_art_approval",
+      "asset": "assets/characters/beyond-the-lens/genesis.svg",
+      "notes": "Provisional silhouette only. True appearance, identity and powers intentionally hidden until future reveal."
+    }
+  ]
+}

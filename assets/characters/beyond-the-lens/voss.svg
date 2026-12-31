@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="880" viewBox="0 0 1300 880" role="img" aria-label="MASTER VOSS full body concept sheet">
+ <rect width="1300" height="880" fill="#edf1f6"/>
+ <rect x="0" width="1300" height="105" fill="#172438"/><rect x="0" y="104" width="1300" height="8" fill="#bb6b6b"/>
+ <text x="52" y="68" font-family="Arial, sans-serif" fill="#ffffff" font-size="53" font-weight="800">MASTER VOSS</text>
+ <text x="1250" y="55" text-anchor="end" font-family="Arial,sans-serif" fill="#c4d4e2" font-size="24">BEYOND THE LENS  •  CHARACTER CONCEPT 01</text>
+ <rect x="30" y="140" width="480" height="704" rx="18" fill="#f9fbff" stroke="#c8d4e1" stroke-width="3"/>
+ <rect x="49" y="158" width="444" height="32" rx="10" fill="#e4ecf3"/><text x="72" y="182" font-family="Arial" font-size="22" font-weight="700" fill="#293744">FULL-BODY VIEW · MODEL REFERENCE</text>
+ <g transform="translate(76,147) scale(1,0.88)"><g stroke="#14212d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<!-- cast shadow --><ellipse cx="155" cy="739" rx="107" ry="18" fill="#132331" stroke="none" opacity=".18"/>
+<!-- boots and legs --><path d="M112 498L112 686L94 714L90 731L145 731L153 700L157 553L164 552L174 701L180 732L237 732L222 705L217 498Z" fill="#242e3d"/>
+<path d="M108 685L151 685L150 704L143 731L90 731L94 715Z M176 686L219 684L238 731L179 731Z" fill="#1b2530"/>
+<path d="M89 721H147 M180 720H236" stroke="#7c8494" stroke-width="7"/>
+<!-- arms --> <path d="M94 307Q57 316 54 371L47 495Q46 515 64 520L90 518Q104 510 100 492L108 402L111 327Z" fill="#182230"/>
+<path d="M219 306Q255 311 268 366L270 491Q272 512 251 519L232 516Q217 508 219 493L204 410L200 326Z" fill="#182230"/>
+<path d="M50 484L96 488L91 519L52 515Z M225 489L270 484L266 515L227 518Z" fill="#7c8494"/>
+<!-- body --><path d="M110 281Q83 295 95 345L109 492Q160 522 219 493L221 344Q231 301 197 283Z" fill="#182230"/>
+<path d="M111 284L154 351L198 285L210 306L163 396L100 306Z" fill="#7c8494" opacity=".94" stroke="none"/>
+<path d="M134 301L153 344L179 301L179 370L154 393L133 372Z" fill="#182230" stroke="none"/>
+<path d="M106 474Q155 488 218 474" stroke="#14212d" stroke-width="11"/>
+<rect x="143" y="477" width="28" height="17" rx="4" fill="#7c8494"/>
+<!-- neck --><path d="M138 247L136 292Q155 320 181 291L177 245Z" fill="#82543d"/>
+<!-- head --> <ellipse cx="156" cy="178" rx="70" ry="94" fill="#82543d"/>
+<ellipse cx="88" cy="190" rx="12" ry="23" fill="#82543d"/><ellipse cx="226" cy="190" rx="12" ry="23" fill="#82543d"/>
+</g>
+<path fill="#abb0b7" stroke="#172131" stroke-width="4" stroke-linejoin="round" d="M92 141 Q82 100 137 89 Q190 63 214 99L210 139 Q190 103 92 141Z"/>
+<g stroke="#21202a" stroke-width="4" stroke-linecap="round">
+<path d="M116 171Q134 159 146 169 M168 169Q183 157 200 170" fill="none"/>
+<ellipse cx="131" cy="187" rx="14" ry="11" fill="#fff7e4"/><ellipse cx="184" cy="187" rx="14" ry="11" fill="#fff7e4"/>
+<circle cx="134" cy="186" r="5" fill="#202731" stroke="none"/><circle cx="181" cy="186" r="5" fill="#202731" stroke="none"/>
+<path d="M158 188L150 213L160 218" fill="none"/>
+<path d="M142 239Q156 245 172 237" fill="none"/>
+</g>
+<path d="M140 246Q155 269 173 246L174 257Q157 279 140 258Z" fill="#25252a"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<rect x="226" y="431" width="55" height="76" rx="5" fill="#243b4b" stroke="#bb6b6b" stroke-width="4"/>
+
+
+</g>
+ <rect x="527" y="140" width="743" height="171" rx="18" fill="#fff" stroke="#d3dce7" stroke-width="3"/>
+ <text x="559" y="185" font-family="Arial" font-size="25" fill="#405067">ROLE</text><text x="559" y="222" font-family="Arial" font-weight="bold" font-size="30" fill="#1c2a3b">Antagonist / forced-evolution leader</text>
+ <text x="559" y="268" font-family="Arial" font-size="23" fill="#405067">AGE: ~50   •   DESIGN HEIGHT: 188 cm</text>
+ <text x="544" y="352" font-family="Arial" font-size="28" font-weight="bold" fill="#263950">EXPRESSION REFERENCES</text>
+ <g transform="translate(535 376) scale(1.28 1.28)"><g transform="translate(0,0)"><rect width="275" height="177" rx="18" fill="#eff3f8"/><ellipse cx="138" cy="95" rx="67" ry="74" fill="#82543d" stroke="#1a2632" stroke-width="5"/><path d="M80 60Q90 0 137 10Q189 0 197 65L175 45L146 33L112 46Z" fill="#abb0b7"/><ellipse cx="112" cy="94" rx="10" ry="8" fill="#f9f1e5"/><ellipse cx="165" cy="94" rx="10" ry="8" fill="#f9f1e5"/><circle cx="112" cy="95" r="4" fill="#232c35"/><circle cx="165" cy="95" r="4" fill="#232c35"/><path d="M130 126Q149 132 169 124" fill="none" stroke="#232630" stroke-width="5"/></g></g>
+ <g transform="translate(900 376) scale(1.28 1.28)"><g transform="translate(0,0)"><rect width="275" height="177" rx="18" fill="#eff3f8"/><ellipse cx="138" cy="95" rx="67" ry="74" fill="#82543d" stroke="#1a2632" stroke-width="5"/><path d="M80 60Q90 0 137 10Q189 0 197 65L175 45L146 33L112 46Z" fill="#abb0b7"/><ellipse cx="112" cy="94" rx="10" ry="8" fill="#f9f1e5"/><ellipse cx="165" cy="94" rx="10" ry="8" fill="#f9f1e5"/><circle cx="112" cy="95" r="4" fill="#232c35"/><circle cx="165" cy="95" r="4" fill="#232c35"/><path d="M109 116Q143 142 178 114" fill="none" stroke="#171b23" stroke-width="6"/></g></g>
+ <g transform="translate(535 620) scale(1.28 1.28)"><g transform="translate(0,0)"><rect width="275" height="177" rx="18" fill="#eff3f8"/><ellipse cx="138" cy="95" rx="67" ry="74" fill="#82543d" stroke="#1a2632" stroke-width="5"/><path d="M80 60Q90 0 137 10Q189 0 197 65L175 45L146 33L112 46Z" fill="#abb0b7"/><ellipse cx="112" cy="94" rx="10" ry="8" fill="#f9f1e5"/><ellipse cx="165" cy="94" rx="10" ry="8" fill="#f9f1e5"/><circle cx="112" cy="95" r="4" fill="#232c35"/><circle cx="165" cy="95" r="4" fill="#232c35"/><path d="M98 76L124 87M169 87L197 76" stroke="#252530" stroke-width="8"/><path d="M126 132L169 130" stroke="#232630" stroke-width="6"/></g></g>
+ <g transform="translate(900 620) scale(1.28 1.28)"><g transform="translate(0,0)"><rect width="275" height="177" rx="18" fill="#eff3f8"/><ellipse cx="138" cy="95" rx="67" ry="74" fill="#82543d" stroke="#1a2632" stroke-width="5"/><path d="M80 60Q90 0 137 10Q189 0 197 65L175 45L146 33L112 46Z" fill="#abb0b7"/><ellipse cx="112" cy="94" rx="10" ry="8" fill="#f9f1e5"/><ellipse cx="165" cy="94" rx="10" ry="8" fill="#f9f1e5"/><circle cx="112" cy="95" r="4" fill="#232c35"/><circle cx="165" cy="95" r="4" fill="#232c35"/><path d="M111 134Q143 112 178 135" fill="none" stroke="#232630" stroke-width="6"/></g></g>
+ <g font-family="Arial" font-size="21" fill="#253143" font-weight="700">
+ <text x="554" y="605">NEUTRAL / FOCUSED</text><text x="922" y="605">SMILE / RELIEVED</text><text x="554" y="848">ANGRY / RESOLVED</text><text x="922" y="848">SAD / WORRIED</text></g>
+ <rect x="55" y="760" width="428" height="66" rx="13" fill="#19293b"/>
+ <text x="73" y="786" font-family="Arial" font-size="20" fill="#e9f3fa">EMOTIONAL ARC</text>
+ <text x="73" y="814" font-family="Arial" font-size="21" font-weight="bold" fill="#ffffff">Composed → uncompromising</text>
+ </svg>
