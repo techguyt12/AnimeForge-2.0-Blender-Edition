@@ -1,0 +1,19 @@
+{
+  "id": "raven",
+  "version": 1,
+  "status": "prototype_pending_art_approval",
+  "reference": "../raven.svg",
+  "height_m": 1.89,
+  "palette": {
+    "skin": "#996047",
+    "hair": "#171C2A",
+    "suit": "#2E394E",
+    "armor": "#485A72",
+    "trim": "#B84B47",
+    "gold": "#CC9A51",
+    "lens": "#111E2B",
+    "lens_glint": "#456073",
+    "ink": "#121622",
+    "scar": "#633D35"
+  }
+}
