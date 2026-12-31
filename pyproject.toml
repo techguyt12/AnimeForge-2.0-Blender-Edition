@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "animeforge-blender-edition"
+version = "0.1.0a0"
+requires-python = ">=3.10"
+description = "Local first shot planning and Blender integration for Beyond the Lens"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["blender_edition*", "stickmotion*"]
