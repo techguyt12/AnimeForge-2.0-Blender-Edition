@@ -1,0 +1,104 @@
+{
+  "title": "Beyond the Lens",
+  "approval": "proposals_pending",
+  "additional_roles": [
+    {
+      "id": "captain-nandi",
+      "name": "CAPTAIN NANDI",
+      "role": "Tactical field commander",
+      "height": 174,
+      "visibility": "on_screen",
+      "status": "proposed",
+      "tone": "Disciplined yet privately questions Voss's orders; recognizable scar and comms headset; not an elite."
+    },
+    {
+      "id": "lieutenant-sabelo",
+      "name": "LIEUTENANT SABELO",
+      "role": "Aircraft security officer",
+      "height": 181,
+      "visibility": "on_screen",
+      "status": "proposed",
+      "tone": "First chapter recurring subordinate; possible hesitation when ordered to shoot Kael."
+    },
+    {
+      "id": "tech-operator",
+      "name": "FLIGHT SYSTEMS OPERATOR",
+      "role": "Airborne monitoring staff",
+      "height": null,
+      "visibility": "voice_only_then_optional",
+      "status": "proposed",
+      "tone": "Calls out power and navigation anomalies aboard Kael's aircraft."
+    },
+    {
+      "id": "martha-parents",
+      "name": "MARTHA'S PARENTS",
+      "role": "Alien scientists / origin secret",
+      "height": null,
+      "visibility": "future_reveal",
+      "status": "narrative_locked",
+      "tone": "Research pioneers who built the first dimensional key and helped Martha escape."
+    },
+    {
+      "id": "alien-governor",
+      "name": "ALIEN RESEARCH AUTHORITY",
+      "role": "Unseen alien experiment administrator",
+      "height": null,
+      "visibility": "future_reveal",
+      "status": "proposed",
+      "tone": "Considers humanity valuable research material, not the same as an entire civilization's unanimous view."
+    },
+    {
+      "id": "ren-bully",
+      "name": "REN'S SCHOOL ANTAGONIST",
+      "role": "School-life antagonist",
+      "height": 177,
+      "visibility": "future_on_screen",
+      "status": "proposed",
+      "tone": "A grounded teenager, not a caricature; motivation developed in school arc."
+    },
+    {
+      "id": "martial-arts-coach",
+      "name": "REN'S FORMER COACH",
+      "role": "Past teacher / flashback",
+      "height": null,
+      "visibility": "flashback_only",
+      "status": "proposed",
+      "tone": "Shows how Ren was pressured into training despite being non-confrontational."
+    },
+    {
+      "id": "school-director",
+      "name": "SCHOOL PRINCIPAL",
+      "role": "Civic recurring supporting role",
+      "height": null,
+      "visibility": "future_on_screen",
+      "status": "proposed",
+      "tone": "Represents school discipline, reports, and everyday South African society."
+    },
+    {
+      "id": "anonymous-handler",
+      "name": "VOSS'S RADIO HANDLER",
+      "role": "Off-screen mission coordinator",
+      "height": null,
+      "visibility": "voice_only",
+      "status": "proposed",
+      "tone": "Delivers orders without revealing location or identity."
+    },
+    {
+      "id": "alien-signal",
+      "name": "UNKNOWN TRANSMISSION VOICE",
+      "role": "Mystery / voice only",
+      "height": null,
+      "visibility": "voice_only",
+      "status": "proposed",
+      "tone": "Foreshadowing, not proof of Martha or Kael's fate."
+    }
+  ],
+  "visibility_definitions": {
+    "on_screen": "Appears visually in at least one chapter",
+    "voice_only": "Heard but not shown",
+    "voice_only_then_optional": "Audio first; later visual undecided",
+    "future_reveal": "Concealed for later chapter",
+    "future_on_screen": "Not in initial aircraft sequence",
+    "flashback_only": "Seen in an authored memory sequence"
+  }
+}

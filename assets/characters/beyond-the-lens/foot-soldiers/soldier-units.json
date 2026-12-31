@@ -1,0 +1,91 @@
+{
+  "title": "Beyond the Lens",
+  "approval": "concept_pending",
+  "fictional_affiliation": "Voss organization — tactical personnel (not a new faction)",
+  "reusable_units": [
+    {
+      "id": "security",
+      "name": "SECURITY TROOPER",
+      "role": "Standard aircraft / facility guard",
+      "height": 180,
+      "tone": "#35465b",
+      "trim": "#b44150",
+      "visor": "#ed5a61",
+      "gear": "carbine",
+      "expression": "Disciplined · Alert · Hesitant",
+      "screen": "on_screen",
+      "scarcity": "common",
+      "count": "6–12 pooled"
+    },
+    {
+      "id": "tracker",
+      "name": "TRACKER TROOPER",
+      "role": "Pursuit and reconnaissance",
+      "height": 177,
+      "tone": "#2b3b44",
+      "trim": "#a37649",
+      "visor": "#d9a064",
+      "gear": "scanner",
+      "expression": "Focused · Suspicious · Determined",
+      "screen": "on_screen",
+      "scarcity": "recurring",
+      "count": "2–4 pooled"
+    },
+    {
+      "id": "shield",
+      "name": "SHIELD TROOPER",
+      "role": "Containment and defensive operations",
+      "height": 186,
+      "tone": "#39485c",
+      "trim": "#5c9ba8",
+      "visor": "#78d5e0",
+      "gear": "shield",
+      "expression": "Resolute · Stern · Strained",
+      "screen": "on_screen",
+      "scarcity": "recurring",
+      "count": "2–4 pooled"
+    },
+    {
+      "id": "pilot",
+      "name": "AIRCRAFT CREW GUARD",
+      "role": "Airborne escort / cockpit security",
+      "height": 179,
+      "tone": "#303b4f",
+      "trim": "#d2ad6a",
+      "visor": "#f1cb7a",
+      "gear": "headset",
+      "expression": "Vigilant · Worried · Alarmed",
+      "screen": "on_screen",
+      "scarcity": "few",
+      "count": "2 pooled"
+    },
+    {
+      "id": "drone",
+      "name": "RECON DRONE",
+      "role": "Unmanned scout / threat scanner",
+      "height": 65,
+      "tone": "#253947",
+      "trim": "#638a96",
+      "visor": "#f16b74",
+      "gear": "propellers",
+      "expression": "Cold sensor · Alert · Disabled",
+      "screen": "on_screen",
+      "scarcity": "common",
+      "count": "1 reusable rig"
+    },
+    {
+      "id": "heavy",
+      "name": "HEAVY ENFORCER",
+      "role": "Armored assault and extraction",
+      "height": 198,
+      "tone": "#313842",
+      "trim": "#a95554",
+      "visor": "#ed7978",
+      "gear": "heavy",
+      "expression": "Intimidating · Persistent · Overwhelmed",
+      "screen": "on_screen",
+      "scarcity": "rare",
+      "count": "1–2 pooled"
+    }
+  ]
+}
